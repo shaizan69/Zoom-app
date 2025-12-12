@@ -114,20 +114,5 @@ npm run build
 - **@zoom/appssdk** - Zoom Apps SDK for integration
 - **CSS3** - Styling
 
-## Submission
 
-This project fulfills the requirements for **Option 3** of the Wise AI Founding Engineer assignment:
 
-- ✅ Initializes the Zoom Apps SDK
-- ✅ Displays the user's Zoom name or meeting ID
-- ✅ Includes interactive SDK actions (meeting context, notifications)
-- ✅ Built with React
-- ✅ Includes comprehensive documentation
-
-## License
-
-This project is created for the Wise AI Founding Engineer assignment.
-
-## Contact
-
-For questions or issues, please contact: founders@wiseai.care
