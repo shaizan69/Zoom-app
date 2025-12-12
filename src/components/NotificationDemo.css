@@ -1,0 +1,217 @@
+.notification-demo {
+  background: white;
+  border-radius: 8px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.notification-demo h2 {
+  margin: 0 0 0.5rem 0;
+  color: #2d8cff;
+  font-size: 1.25rem;
+}
+
+.demo-description {
+  margin: 0 0 1.5rem 0;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.notification-status {
+  background-color: #f9f9f9;
+  border-radius: 6px;
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.status-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.status-item:last-child {
+  border-bottom: none;
+}
+
+.status-label {
+  font-weight: 600;
+  color: #333;
+  font-size: 0.9rem;
+}
+
+.status-value {
+  color: #666;
+  font-family: 'Courier New', monospace;
+  font-size: 0.9rem;
+}
+
+.status-value.sent {
+  color: #28a745;
+  font-weight: 600;
+}
+
+.status-value.pending {
+  color: #ffc107;
+}
+
+.notification-info {
+  background-color: #f0f7ff;
+  border-left: 4px solid #2d8cff;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.notification-info h3 {
+  margin: 0 0 0.75rem 0;
+  color: #2d8cff;
+  font-size: 1rem;
+}
+
+.notification-info ul {
+  margin: 0;
+  padding-left: 1.5rem;
+  color: #333;
+}
+
+.notification-info li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.notification-info li:last-child {
+  margin-bottom: 0;
+}
+
+.checkmark {
+  color: #28a745;
+  font-weight: bold;
+  margin-left: 0.5rem;
+}
+
+.custom-reminder-section {
+  margin-top: 1.5rem;
+  padding-top: 1.5rem;
+  border-top: 2px solid #f0f0f0;
+}
+
+.custom-reminder-section h3 {
+  margin: 0 0 0.5rem 0;
+  color: #2d8cff;
+  font-size: 1rem;
+}
+
+.reminder-description {
+  margin: 0 0 1rem 0;
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.reminder-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.reminder-input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.reminder-input:focus {
+  outline: none;
+  border-color: #2d8cff;
+  box-shadow: 0 0 0 3px rgba(45, 140, 255, 0.1);
+}
+
+.reminder-input:disabled {
+  background-color: #f5f5f5;
+  cursor: not-allowed;
+}
+
+.set-reminder-btn {
+  background-color: #2d8cff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.set-reminder-btn:hover:not(:disabled) {
+  background-color: #1e6fd9;
+}
+
+.set-reminder-btn:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.reminder-active {
+  background-color: #f0f7ff;
+  border: 1px solid #2d8cff;
+  border-radius: 6px;
+  padding: 1rem;
+}
+
+.reminder-status {
+  margin-bottom: 1rem;
+}
+
+.reminder-status p {
+  margin: 0.5rem 0;
+  color: #333;
+}
+
+.reminder-details {
+  color: #2d8cff;
+  font-style: italic;
+}
+
+.reminder-countdown {
+  color: #666;
+  font-size: 0.9rem;
+  font-family: 'Courier New', monospace;
+}
+
+.cancel-reminder-btn {
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.cancel-reminder-btn:hover {
+  background-color: #c82333;
+}
+
+.reminder-sent {
+  margin-top: 1rem;
+  padding: 0.75rem;
+  background-color: #d4edda;
+  border: 1px solid #28a745;
+  border-radius: 6px;
+  color: #28a745;
+  text-align: center;
+}
+
+.reminder-sent p {
+  margin: 0;
+  font-weight: 600;
+}
+
+
